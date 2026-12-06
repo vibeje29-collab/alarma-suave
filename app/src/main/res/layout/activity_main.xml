@@ -146,6 +146,14 @@
                     android:buttonTint="@color/acento"
                     android:text="Pájaros"
                     android:textColor="@color/texto" />
+                <RadioButton
+                    android:id="@+id/sRio"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:buttonTint="@color/acento"
+                    android:text="Río"
+                    android:textColor="@color/texto" />
             </RadioGroup>
 
             <TextView
@@ -201,5 +209,14 @@
             android:textAllCaps="false"
             android:textColor="@color/suave"
             android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Sonidos: Lluvia de alex36917 y Olas de Luftrum (CC BY, freesound.org). Pájaros de kvgarlic y Río de gluckose (CC0). Editados por el proyecto Blanket."
+            android:textColor="@color/suave"
+            android:textSize="11sp" />
     </LinearLayout>
 </ScrollView>

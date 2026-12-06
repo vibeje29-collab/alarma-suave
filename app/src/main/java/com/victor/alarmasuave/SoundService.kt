@@ -88,6 +88,7 @@ class SoundService : Service() {
     private fun recursoSonido(): Int = when (Alarma.prefs(this).getString(Alarma.K_SONIDO, "lluvia")) {
         "olas" -> R.raw.olas
         "pajaros" -> R.raw.pajaros
+        "rio" -> R.raw.rio
         else -> R.raw.lluvia
     }
 

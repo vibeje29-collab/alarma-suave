@@ -55,6 +55,7 @@ class MainActivity : Activity() {
             when (p.getString(Alarma.K_SONIDO, "lluvia")) {
                 "olas" -> R.id.sOlas
                 "pajaros" -> R.id.sPajaros
+                "rio" -> R.id.sRio
                 else -> R.id.sLluvia
             }
         )
@@ -97,6 +98,7 @@ class MainActivity : Activity() {
     private fun sonidoElegido() = when (sonido.checkedRadioButtonId) {
         R.id.sOlas -> "olas"
         R.id.sPajaros -> "pajaros"
+        R.id.sRio -> "rio"
         else -> "lluvia"
     }
 
@@ -221,6 +223,7 @@ class MainActivity : Activity() {
         val res = when (sonidoElegido()) {
             "olas" -> R.raw.olas
             "pajaros" -> R.raw.pajaros
+            "rio" -> R.raw.rio
             else -> R.raw.lluvia
         }
         prueba = MediaPlayer().apply {
